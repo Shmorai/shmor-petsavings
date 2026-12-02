@@ -1,6 +1,6 @@
 # PetSavings (petsavings.shmor.ai)
 
-A Shmor marketplace (shared rules in `../../CLAUDE.md`): its own brand, design and SEO. Pet supplies, food, insurance and accessories compared for dogs, cats and small pets, with savings guides and help finding trusted local pet services. Repo: `Shmorai/shmor-petsavings` (private until launch). Status: **live**, with Raw Paws Pet Food (CJ) referral links (see "Affiliate partners").
+A Shmor marketplace (shared rules in `../../CLAUDE.md`): its own brand, design and SEO. Pet supplies, food, insurance and accessories compared for dogs, cats and small pets, with savings guides and help finding trusted local pet services. Repo: `Shmorai/shmor-petsavings` (private until launch). Status: **live**, with Raw Paws Pet Food (CJ) and Paw.com (Rakuten) referral links (see "Affiliate partners").
 
 ## Where things are
 | What | Where |
@@ -36,6 +36,8 @@ After changing `shmor-site.json`, also run `node tools/sync-network.js` in `../.
 - Codes for the **PetSavings property (PID 101926900)**: home (evergreen), frozen, treats, chews, autoship, sale, dogtreats; banners "Fresh, Healthy Pet Food" 300x250 ×2 (`b-fresh-300`, `b-shop-300`; self-hosted PNGs in `assets/img/partners/`; no 728x90 exists for this advertiser).
 - Placed: home card; pet-food (card, raw-food paragraph + banner, Auto Ship link in "Ways to pay less"); save-on-pet-supplies (card, autoship + sale links + banner in Food and treats); dog-supplies (chews link in Toys); posts: food labels (frozen link), new puppy (dog treats link + chews button), winter hazards (treats instead of leftovers).
 
+- **Paw.com** (Rakuten 53633, added 2026-12-02; PetSavings channel SID 4780186, publisher id `MAGiftVC%2aHQ` — keep the %2a exactly). US dog beds, waterproof throw blankets, cooling beds, travel gear; 0–2% tiered, standard Rakuten agreement (no extra coupon/search policies). Ships internationally (shipping, taxes and duties at checkout); free shipping only over $150 within the contiguous US (Rakuten's "over $100" link is out of date, not used); opened returns lose 20% (US) / 25% (international) restocking. Slugs `rk53633-home` (evergreen, link 2) and `rk53633-logo` (1476x472 logo, self-hosted, used as both banner sizes). Placed: dog-supplies (Crates and beds line + logo + partner card), save-on-pet-supplies (cost-of-buying-abroad line), new-puppy-checklist ("What can wait"). Skipped Black Friday code CHEER40 (no end date shown).
+- Rakuten pending on this channel: Woof 50218, Coastal Pet 52988, plus Pets at Home, Hill's, Zesty Paws, Invisible Fence from Nov.
 ## Referral links
 Candidates for more: online pet stores, pet insurers, pet pharmacies, food subscription brands and pet-sitting platforms with affiliate programmes (Awin/CJ/Impact). Paste exact links from the user only. Every page already has a `partnersTitle`, so adding slugs to `"partners"` is enough.
 Add to `shmor-site.json` → `"links"`, list slugs in a page's `"partners"` (or add `"offers"`), rebuild, sync the master, then commit both repos.

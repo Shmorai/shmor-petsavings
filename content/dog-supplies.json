@@ -41,7 +41,7 @@
     },
     {
       "h2": "Crates and beds",
-      "html": "<ul><li><strong>Crates:</strong> your dog should be able to stand up, turn around and lie down comfortably. For puppies, a crate with a divider lets you buy the adult size once.</li><li><strong>Beds:</strong> measure your dog lying stretched out. Washable covers save money over time. Older or larger dogs may benefit from supportive (orthopaedic) foam.</li><li><strong>Chewers:</strong> pick tough, chew-resistant beds and avoid stuffing a puppy might swallow.</li></ul>"
+      "html": "<ul><li><strong>Crates:</strong> your dog should be able to stand up, turn around and lie down comfortably. For puppies, a crate with a divider lets you buy the adult size once.</li><li><strong>Beds:</strong> measure your dog lying stretched out. Washable covers save money over time. Older or larger dogs may benefit from supportive (orthopaedic) foam.</li><li><strong>Chewers:</strong> pick tough, chew-resistant beds and avoid stuffing a puppy might swallow.</li></ul>\n<p>For washable beds and furniture covers, [[link:rk53633-home|Paw.com]] sells dog beds with removable covers and waterproof throw blankets. It is a US store that also ships abroad; check delivery costs, duties and its return terms (opened items carry a restocking fee) before you order.</p>\n[[banner:rk53633-logo|rk53633-logo]]"
     },
     {
       "h2": "Toys and enrichment",
@@ -78,5 +78,8 @@
     "dog-walkers-and-pet-sitters",
     "flea-tick-and-worming",
     "blog/antifreeze-and-winter-walk-dangers-for-pets"
+  ],
+  "partners": [
+    "rk53633-home"
   ]
 }
