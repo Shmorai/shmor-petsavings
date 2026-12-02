@@ -1,0 +1,87 @@
+{
+  "title": "Feeding Raw Dog Food: Hygiene and Safety Basics",
+  "description": "Thinking of feeding raw dog food? What FDA testing found about Salmonella and Listeria, plus the hand-washing, storage and vet checks to follow.",
+  "eyebrow": "Pet food · Safety",
+  "h1": "Feeding raw dog food: the hygiene and safety basics every owner should know",
+  "intro": "Raw and frozen raw food is a popular choice, but it carries different risks from cooked or dry food, and those risks reach the people in your home as well as your dog. Here is what the US FDA found when it tested raw pet food and the safe-handling steps it recommends. This is not veterinary advice: talk to your vet before changing your pet's diet.",
+  "cardText": "What FDA testing found in raw pet food, plus the hand-washing, storage and vet checks to follow if you feed it.",
+  "keywords": [
+    "raw dog food safety",
+    "feeding raw dog food",
+    "raw pet food salmonella",
+    "is raw dog food safe",
+    "how to handle raw dog food",
+    "frozen raw dog food",
+    "raw dog food hygiene",
+    "raw feeding risks"
+  ],
+  "sections": [
+    {
+      "h2": "What FDA testing found in raw pet food",
+      "html": "<p>In a two-year study the FDA's Center for Veterinary Medicine screened over 1,000 pet food samples for bacteria that cause foodborne illness. In the second year it tested 196 commercially available raw dog and cat food samples: <strong>15 were positive for Salmonella and 32 for Listeria monocytogenes</strong>. Among the other types tested, such as dry dog food, semi-moist food and jerky-type treats, almost none were positive (one dry cat food sample was positive for Salmonella). Canned food was not tested. The FDA concluded the study identified a potential health risk for pets eating raw food and for the owners handling it. The study ran from 2010 to 2012, so check the FDA's recall pages for current alerts.</p>"
+    },
+    {
+      "h2": "Handling raw food: the FDA's tips",
+      "html": "<ul><li><strong>Wash hands</strong> with soap and water for at least 20 seconds after handling raw pet food and after touching surfaces or objects that have touched it.</li><li><strong>Clean, then disinfect</strong> countertops, bowls, utensils and cutting boards: first hot soapy water, then a disinfectant. Or run items through the dishwasher.</li><li><strong>Thaw safely</strong> in the refrigerator or microwave, not on the counter or in the sink.</li><li><strong>Do not rinse</strong> raw meat, because bacteria can splash onto other food and surfaces.</li><li><strong>Keep it separate</strong> from other food, and cover and refrigerate leftovers right away or throw them out safely.</li><li><strong>Skip the kisses.</strong> Do not let your dog lick your face, especially after a raw meal, and wash your hands after touching or being licked by your pet.</li></ul>"
+    },
+    {
+      "h2": "Is the food nutritionally complete?",
+      "html": "<p>Safety is only half the question. Whatever you feed should be labelled complete and balanced for your dog's life stage; our guide to <a href=\"/blog/how-to-read-pet-food-labels/\">reading pet food labels</a> shows what to look for. Home-made raw diets can easily be unbalanced, so ask your vet or a veterinary nutritionist before starting one. If you switch foods, do it gradually: see <a href=\"/blog/how-to-switch-your-dogs-food/\">how to switch your dog's food safely</a>.</p>"
+    },
+    {
+      "h2": "Check recalls and talk to your vet",
+      "html": "<p>Both raw and cooked pet foods are recalled from time to time, including for Salmonella and Listeria. Our guide to <a href=\"/blog/pet-food-recalls-what-to-do/\">pet food recalls</a> explains how to check. Talk to your vet first if there are babies, older adults, pregnant women or anyone with a weakened immune system in your home, or if your dog has health problems, because they may advise against raw feeding. If your dog has vomiting or diarrhoea, or a person in the household becomes unwell after handling raw food, contact your vet or a doctor.</p>"
+    },
+    {
+      "h2": "If you decide to buy frozen raw",
+      "html": "<p>If you and your vet agree it suits your dog, buy from a supplier that clearly states its food is complete and balanced, and follow the handling steps above every time. One option for US readers is [[link:cj7127091-frozen|frozen raw dog food from Raw Paws Pet Food]], a partner of ours (US delivery only). We may earn a commission, which does not change what we recommend.</p><p>[[button:cj7127091-frozen|See frozen raw food (US delivery only)]]</p>"
+    },
+    {
+      "h2": "Households with higher risk",
+      "html": "<p>Because bacteria from raw food can spread from hands, bowls, surfaces and even your dog's mouth, think about who is in your home. Children, older adults, pregnant women and anyone with a weakened immune system are generally more vulnerable to foodborne illness, so ask your doctor and vet whether raw feeding makes sense. Keep raw food and bowls away from where children eat and play.</p>"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Is raw dog food safe?",
+      "a": "It carries a higher risk of bacterial contamination. In FDA testing, 15 of 196 raw pet food samples had Salmonella and 32 had Listeria, which were far more than other pet food types. Safe handling lowers the risk for you."
+    },
+    {
+      "q": "Does freezing kill the bacteria?",
+      "a": "Do not assume so. The FDA tells owners to freeze raw products until use but to keep following hygiene steps, because freezing is not a substitute for careful handling."
+    },
+    {
+      "q": "Can I let my dog lick me after a raw meal?",
+      "a": "The FDA advises against it. Do not kiss your pet around the mouth or let it lick your face, especially after it has eaten raw food."
+    },
+    {
+      "q": "Should I ask my vet before feeding raw?",
+      "a": "Yes. Your vet can advise on nutrition, your dog's health and your household's risks."
+    }
+  ],
+  "sources": [
+    {
+      "title": "US FDA: Get the Facts! Raw Pet Food Diets can be Dangerous to You and Your Pet",
+      "url": "https://www.fda.gov/animal-veterinary/animal-health-literacy/get-facts-raw-pet-food-diets-can-be-dangerous-you-and-your-pet"
+    },
+    {
+      "title": "US FDA: Tips for Safe Handling of Pet Food and Treats",
+      "url": "https://www.fda.gov/animal-veterinary/animal-health-literacy/tips-safe-handling-pet-food-and-treats"
+    }
+  ],
+  "related": [
+    "pet-food",
+    "blog/how-to-read-pet-food-labels",
+    "blog/pet-food-recalls-what-to-do"
+  ],
+  "date": "2026-12-02",
+  "updated": "2026-12-02",
+  "slug": "blog/feeding-raw-dog-food-safely",
+  "type": "post",
+  "image": {
+    "src": "https://images.unsplash.com/photo-1714068691210-073dc52c6c1d",
+    "alt": "A brown and white dog eating from a food bowl",
+    "credit": "Ayla Verschueren",
+    "creditUrl": "https://unsplash.com/@moob"
+  }
+}
