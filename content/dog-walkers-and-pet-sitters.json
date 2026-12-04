@@ -1,5 +1,5 @@
 {
-  "updated": "2026-10-13",
+  "updated": "2026-12-04",
   "slug": "dog-walkers-and-pet-sitters",
   "short": "Walkers & sitters",
   "title": "Dog Walkers & Pet Sitters: How to Choose Safely",
@@ -38,8 +38,16 @@
       "html": "<ul><li><strong>Insurance</strong> covering public liability and care, custody and control of your pet, and key cover if they hold your keys.</li><li><strong>Background checks:</strong> a DBS check in the UK, or a background check in the US.</li><li><strong>Licences:</strong> in England, home boarders and dog day care need a council licence. Dog walkers don’t, but some councils limit how many dogs one person can walk in public spaces.</li><li><strong>Pet first aid training</strong> and an emergency plan, including your vet’s details.</li><li><strong>Professional membership:</strong> in the US, groups such as NAPPS and Pet Sitters International offer membership and training.</li></ul>"
     },
     {
+      "h2": "Local walking rules a good dog walker should know",
+      "html": "<p>In England and Wales, councils can use Public Spaces Protection Orders (PSPOs), created under the Anti-social Behaviour, Crime and Policing Act 2014, to set local dog rules. These can include where dogs must be on a lead, areas they are excluded from and, in some areas, the maximum number of dogs one person may walk at once. The limits differ from council to council, so there is no single national number. Ask a walker which limit applies where they walk your dog and how they stick to it, and check your own council's website for orders covering your local parks.</p><p>The same applies if a walker takes several dogs out together: ask how many, how they are kept under control and whether your dog will walk alone or in a group.</p>"
+    },
+    {
       "h2": "Questions to ask at a meet-and-greet",
       "html": "<ol><li>How many dogs do you walk at once, and do you walk them on or off lead?</li><li>How do you transport dogs, and are they secured in the vehicle?</li><li>Will the same person visit each time?</li><li>How do you send updates, and what happens if you’re ill?</li><li>Can I see your insurance certificate and any licence?</li></ol>"
+    },
+    {
+      "h2": "Agreeing the details in writing",
+      "html": "<p>Before the first booking, write down what you have agreed so there are no surprises later:</p><ul><li>Dates, times and the length of each visit or walk</li><li>Where your dog will be walked and whether off-lead time is allowed</li><li>How your keys are stored and who else can access them</li><li>Your vet's details, your emergency contact and who may authorise treatment</li><li>Feeding, medication and any behaviour your dog needs managing</li><li>Price, cancellation terms and how you will be told about any incident</li></ul><p>A professional walker or sitter will usually welcome this. If they will not, treat it as a warning sign.</p>"
     }
   ],
   "faqs": [
@@ -50,6 +58,18 @@
     {
       "q": "What insurance should a pet sitter have?",
       "a": "Look for public liability insurance plus care, custody and control cover, which protects pets in their care. Key cover is useful if they hold your keys."
+    },
+    {
+      "q": "Is there a limit on how many dogs a walker can take out at once?",
+      "a": "In England and Wales there is no single national limit. Some councils set one through a Public Spaces Protection Order, so check the order for the area where your dog is walked."
+    },
+    {
+      "q": "Should a pet sitter meet my dog before the first booking?",
+      "a": "Yes. A meet-and-greet lets you see how the sitter handles your pet, run through routines and keys, and check insurance and references before you commit."
+    },
+    {
+      "q": "What should I do if my dog is injured on a walk?",
+      "a": "Your walker should tell you straight away and take the dog to the vet you have named if needed. Agree in advance who can authorise treatment and who pays, and ask whether their insurance covers it."
     }
   ],
   "sources": [
@@ -64,6 +84,10 @@
     {
       "title": "Pet Sitters International (US)",
       "url": "https://www.petsit.com/"
+    },
+    {
+      "title": "Anti-social Behaviour, Crime and Policing Act 2014 (legislation.gov.uk)",
+      "url": "https://www.legislation.gov.uk/ukpga/2014/12/contents"
     }
   ],
   "related": [
