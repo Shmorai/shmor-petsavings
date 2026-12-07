@@ -1,0 +1,84 @@
+{
+  "date": "2026-12-07",
+  "updated": "2026-12-07",
+  "slug": "blog/taking-your-dog-or-cat-to-the-eu-from-great-britain",
+  "type": "post",
+  "title": "Taking Your Dog or Cat to the EU From Great Britain",
+  "description": "Taking a dog or cat from Great Britain to the EU: microchip, rabies vaccine, animal health certificate timings and what to book with your vet.",
+  "eyebrow": "Travel · Pet rules",
+  "h1": "Taking your dog or cat to the EU from Great Britain: the paperwork, step by step",
+  "intro": "Planning a New Year break in Europe with your dog or cat? Pet passports issued in England, Scotland or Wales are not accepted for entry to the EU, and you need an animal health certificate for each trip. The steps take weeks, not days, so it pays to start early. Here is the order to do them in, based on GOV.UK guidance as of December 2026.",
+  "cardText": "Pet passports from Great Britain no longer work for the EU. The microchip, rabies and animal health certificate steps in the right order.",
+  "keywords": [
+    "take dog to europe from uk",
+    "animal health certificate dog",
+    "pet travel eu from great britain",
+    "pet passport after brexit",
+    "rabies vaccination dog travel",
+    "take cat abroad uk",
+    "ahc dog eu",
+    "taking pets to france from uk",
+    "dog travel documents uk to eu",
+    "pet travel checklist"
+  ],
+  "sections": [
+    {
+      "h2": "Step 1: microchip first",
+      "html": "<p>GOV.UK says your pet must be microchipped <strong>before, or at the same time as</strong>, its rabies vaccination. If the vaccination was given before the chip, the pet has to be vaccinated again, which costs time and money. If you are not sure your details are current, our guide to <a href=\"/blog/cat-and-dog-microchipping-rules-england/\">microchipping rules in England</a> explains how to check and update them.</p>"
+    },
+    {
+      "h2": "Step 2: rabies vaccination and the 21-day wait",
+      "html": "<p>The vet needs proof that your pet is at least 12 weeks old. After the first vaccination (or the last dose of the first course) you must wait at least <strong>21 full days</strong> before travelling; the exact wait depends on the vaccine type. No new wait applies after a booster if the cover was never allowed to lapse. Keep the booster dates in your diary, because a lapse during a trip can make your certificate invalid for onward travel or the return journey.</p>"
+    },
+    {
+      "h2": "Step 3: the animal health certificate (AHC)",
+      "html": "<p>Ask your vet for an animal health certificate for the EU. GOV.UK says that, from the date it is issued, it is valid for <strong>10 days</strong> for entry into the EU and <strong>6 months</strong> for onward travel within the EU and re-entry to Great Britain. You need a new one for each trip, so book the appointment close to your departure date. You will also be asked to sign a declaration that you will not sell or rehome the pet abroad.</p><p>Vets set their own fees and GOV.UK gives no standard price, so ask for a quote when you book, and compare practices if you wish. Our <a href=\"/save-on-pet-supplies/\">ways to save</a> page has other ideas for keeping pet costs down.</p>"
+    },
+    {
+      "h2": "Step 4: dogs and tapeworm treatment",
+      "html": "<p>GOV.UK says tapeworm treatment applies to dogs only, and that some countries require it. Check the rules for your destination (and any country you pass through) with the relevant authority before you book your AHC appointment, as the treatment has to fall within a set window before arrival.</p>"
+    },
+    {
+      "h2": "Travelling day: comfort, safety and insurance",
+      "html": "<p>Use a crate or a harness designed for car travel, take plenty of water and plan breaks. Pet travel gear such as [[link:rk53633-home|beds and waterproof blankets from Paw.com]] (a US store; shipping, taxes and duties show at checkout) can help a nervous animal settle, but you do not need to buy anything new. Check whether your <a href=\"/pet-insurance/\">pet insurance</a> covers vet treatment abroad and whether any limits apply, and note down the contact details of a vet at your destination.</p><p>You can take up to five pets in a private vehicle, or as foot passengers, under the GOV.UK rules, with some exceptions for events and commercial exports. Pets can also travel within five days of you, with your signed permission.</p>"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can I use my UK pet passport to take my dog to the EU?",
+      "a": "No. GOV.UK says pet passports issued in England, Scotland or Wales are not accepted for entry to the EU. You need an animal health certificate for each trip. Northern Ireland residents can use an EU pet passport."
+    },
+    {
+      "q": "How long is an animal health certificate valid?",
+      "a": "From the issue date, 10 days for entry into the EU, and 6 months for onward travel within the EU and re-entry to Great Britain, as long as rabies cover does not lapse."
+    },
+    {
+      "q": "How long before travel does my pet need a rabies vaccination?",
+      "a": "At least 21 full days after the first vaccination or the last dose of the first course, depending on the vaccine type. Your vet can confirm the date."
+    },
+    {
+      "q": "Does my cat need tapeworm treatment?",
+      "a": "GOV.UK says tapeworm treatment applies only to dogs, and some countries require it. Check your destination's rules."
+    }
+  ],
+  "sources": [
+    {
+      "title": "GOV.UK: Taking your pet dog, cat or ferret abroad",
+      "url": "https://www.gov.uk/taking-your-pet-abroad"
+    },
+    {
+      "title": "GOV.UK: Getting an animal health certificate",
+      "url": "https://www.gov.uk/taking-your-pet-abroad/getting-an-animal-health-certificate"
+    }
+  ],
+  "related": [
+    "pet-insurance",
+    "blog/cat-and-dog-microchipping-rules-england"
+  ],
+  "image": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/Cute_small_dog_in_a_car_wearing_a_safe_harness_and_seat_belt._Ready_to_travel._Traveling_with_pets_concept_%2850011313628%29.jpg/1920px-Cute_small_dog_in_a_car_wearing_a_safe_harness_and_seat_belt._Ready_to_travel._Traveling_with_pets_concept_%2850011313628%29.jpg",
+    "alt": "A small dog sitting in a car wearing a safety harness clipped to the seat belt",
+    "credit": "Jernej Furman / CC BY 2.0",
+    "creditUrl": "https://commons.wikimedia.org/wiki/File:Cute_small_dog_in_a_car_wearing_a_safe_harness_and_seat_belt._Ready_to_travel._Traveling_with_pets_concept_(50011313628).jpg"
+  }
+}
