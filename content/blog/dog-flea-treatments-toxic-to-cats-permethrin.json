@@ -1,0 +1,75 @@
+{
+  "title": "Dog Flea Treatments Can Poison Cats: Permethrin Risk",
+  "description": "Permethrin in some dog flea spot-ons is highly toxic to cats. Signs of poisoning, what to do straight away, and how to keep cats safe in a multi-pet home.",
+  "eyebrow": "Pet safety · Flea control",
+  "h1": "Dog flea treatments and cats: why permethrin is dangerous and what to do",
+  "intro": "Flea treatment is routine in most homes, but one mix-up can be dangerous: some dog spot-ons contain permethrin, which is highly toxic to cats. Here is how poisoning happens, the signs to watch for and how to keep every pet in the house safe. This is general information, not veterinary advice; call your vet if in doubt.",
+  "cardText": "Permethrin in some dog flea products is highly toxic to cats. Know the signs and how to prevent a mix-up.",
+  "keywords": [
+    "dog flea treatment toxic to cats",
+    "permethrin cats",
+    "permethrin poisoning cats",
+    "dog spot on cat poisoning",
+    "flea treatment for cats and dogs",
+    "cat flea treatment safe",
+    "permethrin dog flea treatment cat",
+    "cat twitching after flea treatment"
+  ],
+  "sections": [
+    {
+      "h2": "Why permethrin is a problem for cats",
+      "html": "<p>PDSA, the UK veterinary charity, says permethrin is used in dog flea products and is highly toxic to cats, and its advice is blunt: never use a dog flea treatment on your cat. Poisoning most often happens when a dog product is applied to a cat by accident, but a cat can also be exposed by grooming or sharing a bed with a recently treated dog. Our <a href=\"/flea-tick-and-worming/\">flea, tick and worming guide</a> covers choosing treatments in general.</p>"
+    },
+    {
+      "h2": "Signs of permethrin poisoning in cats",
+      "html": "<p>PDSA lists these signs:</p><ul><li>Drooling</li><li>Wobbling or losing balance</li><li>Wide pupils</li><li>Twitching and tremors</li><li>Seizures</li><li>Struggling to breathe</li></ul><p>It says signs usually appear within a few hours but can take up to 36 hours, and that untreated poisoning can be fatal.</p>"
+    },
+    {
+      "h2": "What to do straight away",
+      "html": "<ul><li><strong>Call your vet immediately</strong>, even before symptoms appear, and say what product was used. Out of hours, use your vet's emergency line.</li><li>PDSA says to wash the product off with warm water and dilute washing-up liquid if your cat allows it, while you arrange help.</li><li>Take the product packaging with you.</li></ul><p>Don't wait to see whether signs develop. Your cat will likely need to be admitted.</p>"
+    },
+    {
+      "h2": "Keeping a mixed cat and dog home safe",
+      "html": "<ul><li><strong>Read the label every time.</strong> Check the species and weight band, and look for the warning that a product is toxic to cats.</li><li><strong>Avoid permethrin dog products if you have a cat.</strong> PDSA advises this; ask your vet about an alternative.</li><li><strong>If you do use one</strong>, PDSA says to keep your cat away from the treated dog and stop it licking the product for 72 hours.</li><li><strong>Store products apart</strong> and apply cat and dog treatments on different days or in different rooms to avoid mix-ups.</li></ul><p>PDSA also notes that cat flea collars with low-dose permethrin are classed as safe by the Veterinary Medicines Directorate, though they should be avoided if your cat shows sensitivity. Our <a href=\"/cat-supplies/\">cat supplies</a> and <a href=\"/dog-supplies/\">dog supplies</a> guides explain what to look for on each label.</p>"
+    },
+    {
+      "h2": "Choosing a treatment with your vet",
+      "html": "<p>The safest route is to ask your vet, or a qualified person at the practice, which product suits each pet, its weight and your household. Parasite control is also seasonal: house fleas can be an issue in heated homes through winter, as our <a href=\"/blog/winter-and-holiday-pet-hazards/\">winter pet hazards guide</a> notes for other risks. Only trust products clearly labelled for the right species.</p>"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can I use a dog flea treatment on my cat?",
+      "a": "No. PDSA says never to use a dog flea treatment on a cat, because permethrin in some dog products is highly toxic to cats."
+    },
+    {
+      "q": "Can my cat be poisoned by touching a treated dog?",
+      "a": "Yes. PDSA says exposure can happen through grooming or sharing a bed with a treated dog, and advises keeping the cat away and stopping licking of the product for 72 hours."
+    },
+    {
+      "q": "How soon do signs of poisoning appear?",
+      "a": "Usually within a few hours but, according to PDSA, they can take up to 36 hours. Call your vet at once if exposure is suspected."
+    }
+  ],
+  "sources": [
+    {
+      "title": "PDSA: Permethrin toxicity in cats",
+      "url": "https://www.pdsa.org.uk/pet-help-and-advice/pet-health-hub/conditions/permethrin-toxicity-in-cats"
+    }
+  ],
+  "date": "2026-12-09",
+  "updated": "2026-12-09",
+  "slug": "blog/dog-flea-treatments-toxic-to-cats-permethrin",
+  "type": "post",
+  "image": {
+    "src": "https://images.unsplash.com/photo-1599907370087-e0955afcb920",
+    "alt": "A white and brown cat resting on a cat tree",
+    "credit": "Shubham Sharma",
+    "creditUrl": "https://unsplash.com/@theeclatcreative"
+  },
+  "related": [
+    "flea-tick-and-worming",
+    "cat-supplies",
+    "dog-supplies"
+  ]
+}
